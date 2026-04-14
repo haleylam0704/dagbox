@@ -1,0 +1,29 @@
+Package: dagbox
+Title: Publication-Quality Rectangular-Node DAGs in ggplot2
+Version: 0.1.0
+Authors@R: c(
+    person("Claude", "Anthropic", role = "aut",
+           comment = "Code authored by Claude (Anthropic AI). Conceptual direction,
+           domain knowledge, and prompting by Haley Lam."),
+    person("Haley", "Lam", email = "lam@wfu.edu", role = "cre",
+           comment = "Conceptual direction, domain knowledge, and prompting"))
+Description: Provides a simple interface for drawing directed acyclic graphs
+    (DAGs) with rectangular nodes in ggplot2. The main gap dagbox fills:
+    ggplot2 has no native support for routing arrows to box edges, so drawing
+    rectangular-node DAGs requires manual coordinate math. dagbox handles this
+    geometry internally — users supply a node table (id, label, x, y) and an
+    edge table (from, to), and dagbox computes where each arrow should start
+    and end, draws the boxes, and returns a ggplot object that can be further
+    customized with standard ggplot2 syntax.
+License: MIT + file LICENSE
+Imports:
+    ggplot2
+Suggests:
+    patchwork,
+    dagitty,
+    knitr,
+    rmarkdown
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
+VignetteBuilder: knitr
